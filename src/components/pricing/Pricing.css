@@ -1,0 +1,131 @@
+.pricing-section {
+  padding: 140px 80px;
+  text-align: center;
+
+  /* 🌈 Premium gradient background */
+  background:
+    radial-gradient(circle at top, rgba(129, 146, 238, 0.15), transparent 60%),
+    linear-gradient(180deg, #f7f9ff, #ffffff);
+}
+
+
+.pricing-title {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.pricing-subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 70px;
+}
+
+.pricing {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.pricing-card {
+  background: white;
+  padding: 50px 40px;
+  width: 300px;
+  border-radius: 22px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: all 0.3s ease;
+  
+}
+
+.pricing-card.highlight {
+  border: 3px solid #5b6cff;
+  transform: scale(1.08);
+  box-shadow:
+    0 30px 80px rgba(91,108,255,0.35),
+    0 0 0 10px rgba(91,108,255,0.05);
+}
+
+.pricing-card:hover {
+  transform: translateY(-12px);
+}
+
+.pricing-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 35px;
+  text-align: left;
+}
+
+.features-list li {
+  margin-bottom: 12px;
+  color: #444;
+}
+
+.btn {
+  padding: 14px 26px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn-primary {
+  background: #7e8aed;
+  color: white;
+  border: none;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #c1c9f3;
+  color: #7a7ae4;
+}
+
+.highlight {
+  border: 3px solid #5b6cff;
+  transform: scale(1.08);
+}
+
+.badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #5b6cff;
+  color: white;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 999px;
+}
+
+@media (max-width: 768px) {
+  .pricing-section {
+    padding: 80px 24px;
+  }
+
+  .pricing {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .pricing-card {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .highlight {
+    transform: none;
+  }
+}
